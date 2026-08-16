@@ -1,5 +1,5 @@
 import React from "react";
-import Counter from "./ PasswordInput ";
+import PasswordInput from "./components/passwordinput";
 
 function App() {
 return (
@@ -8,3 +8,5 @@ return (
 </div>
 );
 }
+
+export default App;
